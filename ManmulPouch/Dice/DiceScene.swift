@@ -127,10 +127,11 @@ final class DiceScene: NSObject, ObservableObject {
         floorGeometry.materials = [floorMaterial]
         let floor = SCNNode(geometry: floorGeometry)
         floor.position = SCNVector3(0, -0.5, 0)
-        floor.physicsBody = SCNPhysicsBody(type: .static, shape: nil)
+        floor.physicsBody = SCNPhysicsBody(type: .static, shape: SCNPhysicsShape(geometry: floorGeometry))
         floor.physicsBody?.friction = 0.9
         floor.physicsBody?.restitution = 0.3
         floor.physicsBody?.categoryBitMask = Category.tray
+        floor.physicsBody?.collisionBitMask = Category.die
         scene.rootNode.addChildNode(floor)
 
         // Invisible tray walls + ceiling keep the dice in view
@@ -150,6 +151,7 @@ final class DiceScene: NSObject, ObservableObject {
         node.physicsBody = SCNPhysicsBody(type: .static, shape: shape)
         node.physicsBody?.restitution = 0.4
         node.physicsBody?.categoryBitMask = Category.tray
+        node.physicsBody?.collisionBitMask = Category.die
         scene.rootNode.addChildNode(node)
     }
 
@@ -200,6 +202,8 @@ final class DiceScene: NSObject, ObservableObject {
         body.angularDamping = 0.12
         body.damping = 0.1
         body.categoryBitMask = Category.die
+        // Spelled out: left to the default, the dice fell straight through the tray.
+        body.collisionBitMask = Category.die | Category.tray
         body.contactTestBitMask = Category.die | Category.tray
         node.physicsBody = body
         return node

@@ -42,21 +42,17 @@ struct DiceView: View {
         .onReceive(NotificationCenter.default.publisher(for: .deviceDidShake)) { _ in
             scene.roll()
         }
-        .navigationTitle("주사위")
+        .onAppear {
+            guard Pouch.demo else { return }
+            scene.setCount(5)
+            scene.roll()
+        }
         .navigationBarTitleDisplayMode(.inline)
         .toolbarBackground(.hidden, for: .navigationBar)
     }
 
     private var header: some View {
-        VStack(spacing: 6) {
-            Text("만물 주머니 · 세 번째 물건")
-                .font(.system(size: 11, weight: .light))
-                .tracking(4)
-                .foregroundStyle(Pouch.boneDim)
-            Text("骰子")
-                .font(.system(size: 22, weight: .bold, design: .serif))
-                .foregroundStyle(Pouch.goldHi)
-        }
+        PropHeader(title: "주사위", caption: "숫자가 필요할 때")
     }
 
     private var countPicker: some View {

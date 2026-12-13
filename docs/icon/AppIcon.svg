@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="felt" cx="50%" cy="34%" r="78%">
+      <stop offset="0" stop-color="#2C6249"/><stop offset="0.55" stop-color="#143325"/><stop offset="1" stop-color="#07140D"/>
+    </radialGradient>
+    <radialGradient id="leather" cx="36%" cy="24%" r="85%">
+      <stop offset="0" stop-color="#8A5632"/><stop offset="0.5" stop-color="#55301C"/><stop offset="1" stop-color="#27130B"/>
+    </radialGradient>
+    <linearGradient id="ruffle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A4B2B"/><stop offset="1" stop-color="#3B2013"/>
+    </linearGradient>
+    <radialGradient id="gold" cx="36%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#FFF0B0"/><stop offset="0.45" stop-color="#E2B448"/><stop offset="1" stop-color="#8A5E17"/>
+    </radialGradient>
+    <linearGradient id="cord" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F9DF8A"/><stop offset="1" stop-color="#B8842A"/>
+    </linearGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF5E4"/><stop offset="1" stop-color="#C9BD9E"/>
+    </linearGradient>
+    <linearGradient id="wax" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FBF5E4"/><stop offset="1" stop-color="#CDBB98"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3B0"/><stop offset="0.55" stop-color="#FFB02E"/><stop offset="1" stop-color="#F0671A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFD873" stop-opacity="0.55"/><stop offset="1" stop-color="#FFD873" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <clipPath id="candleClip"><rect x="478" y="196" width="68" height="300" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#felt)"/>
+  <ellipse cx="512" cy="912" rx="330" ry="34" fill="#000" opacity="0.5" filter="url(#soft)"/>
+
+  <!-- candle -->
+  <circle cx="512" cy="150" r="170" fill="url(#glow)"/>
+  <g filter="url(#drop)">
+    <rect x="478" y="196" width="68" height="300" rx="10" fill="url(#wax)"/>
+    <g clip-path="url(#candleClip)" stroke="#D2A039" stroke-width="17">
+      <path d="M460 262 L566 214"/><path d="M460 336 L566 288"/><path d="M460 410 L566 362"/><path d="M460 484 L566 436"/>
+    </g>
+    <rect x="508" y="172" width="8" height="28" rx="4" fill="#2B1B14"/>
+    <path d="M512 62 C548 112 556 138 556 156 A44 44 0 0 1 468 156 C468 138 476 112 512 62 Z" fill="url(#flame)"/>
+    <path d="M512 118 C528 140 532 152 532 162 A20 20 0 0 1 492 162 C492 152 496 140 512 118 Z" fill="#FFF8D6"/>
+  </g>
+
+  <!-- coin -->
+  <g filter="url(#drop)" transform="translate(22 -18)">
+    <circle cx="352" cy="318" r="112" fill="url(#gold)" stroke="#6E4A10" stroke-width="8"/>
+    <circle cx="352" cy="318" r="88" fill="none" stroke="#8A5E17" stroke-width="6" opacity="0.75"/>
+    <circle cx="352" cy="318" r="34" fill="#7A5212"/>
+    <g stroke="#7A5212" stroke-width="13" stroke-linecap="round">
+      <path d="M352 256v-16M352 380v16M290 318h-16M414 318h16M308 274l-11-11M396 362l11 11M396 274l11-11M308 362l-11 11"/>
+    </g>
+  </g>
+
+  <!-- die -->
+  <g filter="url(#drop)" transform="translate(-26 -24) rotate(14 676 322) translate(676 322) scale(0.86) translate(-676 -322)">
+    <rect x="574" y="220" width="204" height="204" rx="42" fill="url(#bone)" stroke="#9C8F70" stroke-width="5"/>
+    <g fill="#4C3208">
+      <circle cx="626" cy="272" r="19"/><circle cx="726" cy="272" r="19"/><circle cx="676" cy="322" r="19"/>
+      <circle cx="626" cy="372" r="19"/><circle cx="726" cy="372" r="19"/>
+    </g>
+  </g>
+
+  <!-- pouch -->
+  <path d="M384 486 C300 540 176 640 190 758 C202 862 304 912 512 912 C720 912 822 862 834 758 C848 640 724 540 640 486 Z" fill="url(#leather)"/>
+  <path d="M250 716 C244 812 330 856 512 856 C694 856 780 812 774 716" fill="none" stroke="#D2A039" stroke-opacity="0.6" stroke-width="7" stroke-dasharray="22 20" stroke-linecap="round"/>
+  <path d="M384 490 C356 452 306 426 286 384 Q334 404 372 380 Q440 410 512 384 Q584 410 652 380 Q690 404 738 384 C718 426 668 452 640 490 Z" fill="url(#ruffle)"/>
+  <path d="M286 384 Q334 404 372 380 Q440 410 512 384 Q584 410 652 380 Q690 404 738 384" fill="none" stroke="#A8703F" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- cord -->
+  <g filter="url(#drop)">
+    <path d="M378 480 Q512 524 646 480" fill="none" stroke="url(#cord)" stroke-width="30" stroke-linecap="round"/>
+    <path d="M512 506 C470 560 452 610 448 668" fill="none" stroke="url(#cord)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M512 506 C554 556 574 600 580 650" fill="none" stroke="url(#cord)" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="512" cy="504" r="27" fill="url(#gold)" stroke="#6E4A10" stroke-width="5"/>
+    <circle cx="448" cy="682" r="23" fill="url(#gold)" stroke="#6E4A10" stroke-width="5"/>
+    <circle cx="580" cy="664" r="23" fill="url(#gold)" stroke="#6E4A10" stroke-width="5"/>
+  </g>
+</svg>

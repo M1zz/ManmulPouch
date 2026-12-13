@@ -47,7 +47,6 @@ struct CoinFlipView: View {
                 tallied = false
             }
         }
-        .navigationTitle("황금 동전")
         .navigationBarTitleDisplayMode(.inline)
         .toolbarBackground(.hidden, for: .navigationBar)
     }
@@ -55,15 +54,7 @@ struct CoinFlipView: View {
     // MARK: Pieces
 
     private var header: some View {
-        VStack(spacing: 6) {
-            Text("만물 주머니 · 첫 번째 물건")
-                .font(.system(size: 11, weight: .light))
-                .tracking(4)
-                .foregroundStyle(Pouch.boneDim)
-            Text("金貨")
-                .font(.system(size: 22, weight: .bold, design: .serif))
-                .foregroundStyle(Pouch.goldHi)
-        }
+        PropHeader(title: "황금 동전", caption: "운에 맡기고 싶을 때")
         .padding(.top, 8)
     }
 
@@ -138,7 +129,7 @@ struct CoinFlipView: View {
     private var resultBanner: some View {
         VStack(spacing: 8) {
             if model.phase == .reveal, let outcome = model.outcome {
-                Text(outcome ? "앞面" : "뒤面")
+                Text(outcome ? "앞" : "뒤")
                     .font(.system(size: 58, weight: .bold, design: .serif))
                     .tracking(10)
                     .foregroundStyle(Pouch.goldHi)
@@ -336,9 +327,6 @@ private struct SunEmblem: View {
                 .fill(Pouch.goldHi)
                 .overlay(Circle().strokeBorder(Pouch.goldDark, lineWidth: size * 0.014))
                 .frame(width: size * 0.27)
-            Text("陽")
-                .font(.system(size: size * 0.15, weight: .bold, design: .serif))
-                .foregroundStyle(Pouch.goldDark)
         }
     }
 }
@@ -356,10 +344,6 @@ private struct MoonEmblem: View {
                 .font(.system(size: size * 0.075))
                 .foregroundStyle(Pouch.goldHi)
                 .offset(x: size * 0.14, y: -size * 0.07)
-            Text("陰")
-                .font(.system(size: size * 0.09, weight: .bold, design: .serif))
-                .foregroundStyle(Pouch.goldDark)
-                .offset(y: size * 0.235)
         }
     }
 }

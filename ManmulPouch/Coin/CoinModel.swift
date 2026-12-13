@@ -24,7 +24,7 @@ final class CoinModel: NSObject, ObservableObject {
     @Published var altitude: Double = 0            // points above the felt
     @Published var scale: Double = 1
     @Published var spinSpeed: Double = 0           // deg/s, for motion blur
-    @Published var outcome: Bool?                  // true = 앞(陽)
+    @Published var outcome: Bool?                  // true = 앞
     @Published var revealSource: String = ""
 
     static let restTilt: Double = -14
@@ -82,7 +82,7 @@ final class CoinModel: NSObject, ObservableObject {
     /// Open the hand: a last half-turn to the decided face.
     func openHand() {
         guard phase == .held, outcome != nil else { return }
-        revealSource = "손 안에서 확인"
+        revealSource = String(localized: "손 안에서 확인")
         beginSettle(duration: 0.48, bounces: false)
     }
 
@@ -140,7 +140,7 @@ final class CoinModel: NSObject, ObservableObject {
 
     private func land() {
         outcome = FateRandom.coin()
-        revealSource = "바닥에 떨어졌다"
+        revealSource = String(localized: "바닥에 떨어졌다")
         SoundEngine.shared.thud()
         Haptics.thud()
         beginSettle(duration: 0.85, bounces: true, extraTurns: 1)

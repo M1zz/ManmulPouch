@@ -241,9 +241,12 @@ struct CandleView: View {
                     .padding(.bottom, 20)
             }
         }
-        .onAppear { blow.onBlow = { model.blowAllOut() }; blow.start() }
+        .onAppear {
+            blow.onBlow = { model.blowAllOut() }
+            blow.start()
+            if Pouch.demo { model.lightAll() }
+        }
         .onDisappear { blow.stop() }
-        .navigationTitle("생일초")
         .navigationBarTitleDisplayMode(.inline)
         .toolbarBackground(.hidden, for: .navigationBar)
     }
@@ -251,15 +254,7 @@ struct CandleView: View {
     // MARK: Pieces
 
     private var header: some View {
-        VStack(spacing: 6) {
-            Text("만물 주머니 · 네 번째 물건")
-                .font(.system(size: 11, weight: .light))
-                .tracking(4)
-                .foregroundStyle(Pouch.boneDim)
-            Text("燭")
-                .font(.system(size: 22, weight: .bold, design: .serif))
-                .foregroundStyle(Pouch.goldHi)
-        }
+        PropHeader(title: "생일초", caption: "축하가 필요할 때")
     }
 
     private var countPicker: some View {

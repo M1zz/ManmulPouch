@@ -1,0 +1,20 @@
+{
+  "sourceLanguage" : "ko",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Prop Pouch" } },
+        "ko" : { "stringUnit" : { "state" : "new", "value" : "만물 주머니" } }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The microphone hears you blow so the candles go out. Nothing is recorded." } },
+        "ko" : { "stringUnit" : { "state" : "new", "value" : "촛불을 입으로 후 불어서 끄기 위해 마이크를 사용합니다. 녹음하지 않습니다." } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,876 @@
+{
+  "sourceLanguage": "ko",
+  "strings": {
+    "0으로": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset"
+          }
+        }
+      }
+    },
+    "0으로 되돌리기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset to zero"
+          }
+        }
+      }
+    },
+    "경고": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Booked"
+          }
+        }
+      }
+    },
+    "계수기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tally Counter"
+          }
+        }
+      }
+    },
+    "구르는 중…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rolling…"
+          }
+        }
+      }
+    },
+    "굴리기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roll"
+          }
+        }
+      }
+    },
+    "기기를 흔들거나 판을 탭해도 굴러갑니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shake the phone or tap the tray to roll"
+          }
+        }
+      }
+    },
+    "길게 눌러 부세요": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press and hold to blow"
+          }
+        }
+      }
+    },
+    "꽝": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safe"
+          }
+        }
+      }
+    },
+    "누군가를 부를 때": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you need someone's attention"
+          }
+        }
+      }
+    },
+    "누르면 잠시 멈춥니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to pause"
+          }
+        }
+      }
+    },
+    "눈": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pips"
+          }
+        }
+      }
+    },
+    "눌러서 부르기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ring for attention"
+          }
+        }
+      }
+    },
+    "눌러서 세기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click to count"
+          }
+        }
+      }
+    },
+    "다시 섞기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shuffle again"
+          }
+        }
+      }
+    },
+    "다시 튕기세요": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flick again"
+          }
+        }
+      }
+    },
+    "당겨서 터뜨리기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pull to pop"
+          }
+        }
+      }
+    },
+    "당첨": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picked"
+          }
+        }
+      }
+    },
+    "돌아가며 제비를 하나씩 뽑으세요": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take turns pulling one stick each"
+          }
+        }
+      }
+    },
+    "동전과 주사위, 제비는 누구도 미리 알 수 없게 정해집니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No one can predict how the coin, dice or lots will land"
+          }
+        }
+      }
+    },
+    "동전을 위로 튕기세요": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flick the coin up"
+          }
+        }
+      }
+    },
+    "뒤": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tails"
+          }
+        }
+      }
+    },
+    "뒤집기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flip"
+          }
+        }
+      }
+    },
+    "뒤집어서 시간 재기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flip to time it"
+          }
+        }
+      }
+    },
+    "마이크를 향해 후— 불어보세요": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blow toward the microphone"
+          }
+        }
+      }
+    },
+    "만물 주머니": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prop Pouch"
+          }
+        }
+      }
+    },
+    "멀리서 알릴 때": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When they need to see it from afar"
+          }
+        }
+      }
+    },
+    "멀리서도 보이는 글자": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Words seen from afar"
+          }
+        }
+      }
+    },
+    "멈춘 글자": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still"
+          }
+        }
+      }
+    },
+    "명": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "people"
+          }
+        }
+      }
+    },
+    "모래시계": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hourglass"
+          }
+        }
+      }
+    },
+    "모래시계를 누르면 시작합니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap the hourglass to start"
+          }
+        }
+      }
+    },
+    "바닥에 떨어졌다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Landed on the table"
+          }
+        }
+      }
+    },
+    "벨을 누르면 땡 하고 울립니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press the bell to ring it"
+          }
+        }
+      }
+    },
+    "보여 줄 글자": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your message"
+          }
+        }
+      }
+    },
+    "분": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "minutes"
+          }
+        }
+      }
+    },
+    "불어서 끄는 촛불": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blow them out"
+          }
+        }
+      }
+    },
+    "빨간 제비가 나왔습니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The red one is out"
+          }
+        }
+      }
+    },
+    "삑 ———": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tweet ———"
+          }
+        }
+      }
+    },
+    "색 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color %lld"
+          }
+        }
+      }
+    },
+    "생일초": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Birthday Candles"
+          }
+        }
+      }
+    },
+    "성냥으로 모두 켜기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light them all"
+          }
+        }
+      }
+    },
+    "소원이 이루어지길": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "May your wish come true"
+          }
+        }
+      }
+    },
+    "손 안에 있다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It's in your hand"
+          }
+        }
+      }
+    },
+    "손 안에서 확인": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caught in hand"
+          }
+        }
+      }
+    },
+    "손바닥으로 화면을 덮어 잡으세요": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cover the screen with your palm to catch it"
+          }
+        }
+      }
+    },
+    "숫자가 필요할 때": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you need a number"
+          }
+        }
+      }
+    },
+    "숫자를 0으로 되돌릴까요?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set the count back to zero?"
+          }
+        }
+      }
+    },
+    "시간을 잴 때": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you need to keep time"
+          }
+        }
+      }
+    },
+    "시간이 다 됐습니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Time's up"
+          }
+        }
+      }
+    },
+    "심판 세트": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Referee Kit"
+          }
+        }
+      }
+    },
+    "앞": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heads"
+          }
+        }
+      }
+    },
+    "앞 아니면 뒤": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heads or tails"
+          }
+        }
+      }
+    },
+    "어디든 누르면 하나 올라갑니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press anywhere to add one"
+          }
+        }
+      }
+    },
+    "여기예요": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Over here"
+          }
+        }
+      }
+    },
+    "운에 맡기고 싶을 때": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you leave it to luck"
+          }
+        }
+      }
+    },
+    "움직임": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motion"
+          }
+        }
+      }
+    },
+    "전광판": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LED Sign"
+          }
+        }
+      }
+    },
+    "제비 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stick %lld"
+          }
+        }
+      }
+    },
+    "제비뽑기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Draw Lots"
+          }
+        }
+      }
+    },
+    "주사위": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dice"
+          }
+        }
+      }
+    },
+    "줄을 아래로 당기면 터집니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pull the string down to pop"
+          }
+        }
+      }
+    },
+    "초를 탭해서 불을 붙이세요": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap a candle to light it"
+          }
+        }
+      }
+    },
+    "촛불을 옆으로 쓸면 꺼집니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe across the flames to put them out"
+          }
+        }
+      }
+    },
+    "축하가 필요할 때": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When there's something to celebrate"
+          }
+        }
+      }
+    },
+    "축하할 때": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When it's time to cheer"
+          }
+        }
+      }
+    },
+    "카드를 위로 밀어 꺼내세요": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe a card up to show it"
+          }
+        }
+      }
+    },
+    "크게 띄우기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show full screen"
+          }
+        }
+      }
+    },
+    "탁상 벨": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desk Bell"
+          }
+        }
+      }
+    },
+    "탭해서 손을 펴세요": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to open your hand"
+          }
+        }
+      }
+    },
+    "탭해서 집어넣기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap to put it away"
+          }
+        }
+      }
+    },
+    "퇴장": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sent off"
+          }
+        }
+      }
+    },
+    "판정이 필요할 때": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When someone has to make the call"
+          }
+        }
+      }
+    },
+    "폭죽": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Party Popper"
+          }
+        }
+      }
+    },
+    "폭죽 터뜨리기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pop the party popper"
+          }
+        }
+      }
+    },
+    "필요할 때 꺼내 쓰는 소품": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Props for when you need one"
+          }
+        }
+      }
+    },
+    "하나 빼기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take one off"
+          }
+        }
+      }
+    },
+    "하나부터 여섯 개": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roll one to six"
+          }
+        }
+      }
+    },
+    "하나씩 셀 때": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you're counting heads"
+          }
+        }
+      }
+    },
+    "한 명만 당첨": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One short straw"
+          }
+        }
+      }
+    },
+    "한 명을 정할 때": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When one person has to be picked"
+          }
+        }
+      }
+    },
+    "합계": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total"
+          }
+        }
+      }
+    },
+    "호루라기와 카드": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whistle and cards"
+          }
+        }
+      }
+    },
+    "화면을 가로로 가득 채웁니다 · 다시 누르면 닫힙니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fills the screen sideways · Tap again to close"
+          }
+        }
+      }
+    },
+    "황금 동전": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gold Coin"
+          }
+        }
+      }
+    },
+    "후 ———": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whoosh ———"
+          }
+        }
+      }
+    },
+    "흐르는 글자": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrolling"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -11,7 +11,7 @@ struct RefereeView: View {
             case .red:    Color(red: 0.85, green: 0.13, blue: 0.13)
             }
         }
-        var title: String {
+        var title: LocalizedStringKey {
             switch self {
             case .yellow: "경고"
             case .red:    "퇴장"
@@ -67,7 +67,6 @@ struct RefereeView: View {
                 presentedCardView(card)
             }
         }
-        .navigationTitle("심판 세트")
         .navigationBarTitleDisplayMode(.inline)
         .toolbarBackground(.hidden, for: .navigationBar)
     }
@@ -75,15 +74,7 @@ struct RefereeView: View {
     // MARK: Header
 
     private var header: some View {
-        VStack(spacing: 6) {
-            Text("만물 주머니 · 두 번째 물건")
-                .font(.system(size: 11, weight: .light))
-                .tracking(4)
-                .foregroundStyle(Pouch.boneDim)
-            Text("審判")
-                .font(.system(size: 22, weight: .bold, design: .serif))
-                .foregroundStyle(Pouch.goldHi)
-        }
+        PropHeader(title: "심판 세트", caption: "판정이 필요할 때")
     }
 
     // MARK: Whistle
