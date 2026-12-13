@@ -129,9 +129,33 @@ https://m1zz.github.io/ManmulPouch/en/
 
 ## 심사 메모
 
-No account or sign-in is required, and there are no in-app purchases. The app works fully offline.
-The microphone is used only on the Birthday Candles screen to detect the user blowing on the device; audio is never recorded or transmitted. If microphone access is denied, the candles can be put out by swiping across the flames.
-All sounds are synthesized in code; the app contains no third-party audio.
+No account or sign-in is required, and there are no in-app purchases, subscriptions or ads. The app works fully offline.
+
+1. Screen recording: provided in the App Review reply in App Store Connect (recorded on a physical iPhone).
+
+2. Purpose and audience: a pocket set of ten small props for anyone who needs one on the spot and does not have it: friends deciding something, teachers and coaches running a game, families at a birthday. It replaces a coin, dice, drawing lots, a referee whistle with cards, a tally counter, an hourglass, a desk bell, an LED sign, birthday candles and a party popper.
+
+3. How to use the main features (no setup, no credentials): the home screen shows the ten props; tap one to open it.
+Coin: flick it up, cover the screen to catch it, then lift your hand.
+Dice: pick 1 to 6 dice and shake the iPhone or tap to roll.
+Lots: choose 2 to 8 people and pull the sticks in turn.
+Whistle: hold to blow; swipe up for a yellow or red card.
+Counter: tap anywhere to add one.
+Hourglass: choose 1, 3, 5 or 10 minutes and flip it.
+Bell: press to ring.
+LED sign: type text, pick a color, scroll or hold.
+Candles: tap to light, blow on the microphone to put them out. If microphone access is denied, swipe across the flames.
+Party popper: pull the string.
+
+4. External services: none. No network requests, no third-party SDKs, analytics, authentication, payment or AI services.
+
+5. Regional differences: none. The app works the same in every region, in Korean and English.
+
+6. Regulated industry or third-party material: not applicable. All sounds are synthesized in code and all artwork is drawn in code; the app contains no third-party audio or images.
+
+7. In-App Purchase: not implemented. The app is free with nothing to buy.
+
+Microphone: used only on the Birthday Candles screen to detect blowing. Audio is never recorded or transmitted.
 
 ## 콘텐츠 권한
 
