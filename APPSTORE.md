@@ -133,6 +133,10 @@ No account or sign-in is required, and there are no in-app purchases. The app wo
 The microphone is used only on the Birthday Candles screen to detect the user blowing on the device; audio is never recorded or transmitted. If microphone access is denied, the candles can be put out by swiping across the flames.
 All sounds are synthesized in code; the app contains no third-party audio.
 
+## 콘텐츠 권한
+
+없음
+
 ## 연령 등급
 
 <!-- 내용 문항이 전부 '해당 없음' 인 앱이면 아래 줄의 주석을 풀어라.
