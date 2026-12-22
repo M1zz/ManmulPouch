@@ -1,5 +1,17 @@
 # 릴리즈 노트
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+만물 주머니가 마음에 드셨다면 개발자를 응원할 수 있어요
+홈 화면 맨 아래에 응원하기가 생겼습니다
+
+### App Store (English)
+
+Enjoying Prop Pouch? You can now tip the developer
+Find it at the bottom of the home screen
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)

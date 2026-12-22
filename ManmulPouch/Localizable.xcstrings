@@ -21,6 +21,16 @@
         }
       }
     },
+    "개발자 응원하기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tip the Developer"
+          }
+        }
+      }
+    },
     "경고": {
       "localizations": {
         "en": {
@@ -567,6 +577,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Motion"
+          }
+        }
+      }
+    },
+    "응원 고맙습니다": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you for the tip"
           }
         }
       }

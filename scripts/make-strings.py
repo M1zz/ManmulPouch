@@ -23,6 +23,7 @@ EN = {
     "전광판": "LED Sign", "멀리서도 보이는 글자": "Words seen from afar",
     "생일초": "Birthday Candles", "불어서 끄는 촛불": "Blow them out",
     "폭죽": "Party Popper", "당겨서 터뜨리기": "Pull to pop",
+    "개발자 응원하기": "Tip the Developer", "응원 고맙습니다": "Thank you for the tip",
     # Coin
     "운에 맡기고 싶을 때": "When you leave it to luck",
     "동전을 위로 튕기세요": "Flick the coin up",

@@ -6,6 +6,7 @@ struct ManmulPouchApp: App {
         WindowGroup {
             HomeView()
                 .preferredColorScheme(.dark)
+                .task { await TipJar.shared.start() }
         }
     }
 }
@@ -112,6 +113,9 @@ struct HomeView: View {
                             .foregroundStyle(Pouch.boneDim.opacity(0.7))
                             .padding(.horizontal, 24)
                             .padding(.vertical, 26)
+
+                        TipMenu()
+                            .padding(.bottom, 26)
                     }
                 }
                 .scrollIndicators(.hidden)
