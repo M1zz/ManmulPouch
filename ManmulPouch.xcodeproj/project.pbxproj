@@ -86,7 +86,7 @@
 				};
 			};
 			buildConfigurationList = C0FFEE000000000000000802 /* Build configuration list for PBXProject "ManmulPouch" */;
-			developmentRegion = ko;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
