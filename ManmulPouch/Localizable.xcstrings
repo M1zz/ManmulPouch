@@ -8,6 +8,12 @@
             "state": "translated",
             "value": "Reset"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0으로"
+          }
         }
       }
     },
@@ -17,6 +23,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reset to zero"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0으로 되돌리기"
           }
         }
       }
@@ -28,6 +40,12 @@
             "state": "translated",
             "value": "Tip the Developer"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개발자 응원하기"
+          }
         }
       }
     },
@@ -37,6 +55,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Booked"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "경고"
           }
         }
       }
@@ -48,6 +72,12 @@
             "state": "translated",
             "value": "Tally Counter"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "계수기"
+          }
         }
       }
     },
@@ -57,6 +87,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rolling…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "구르는 중…"
           }
         }
       }
@@ -68,6 +104,12 @@
             "state": "translated",
             "value": "Roll"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "굴리기"
+          }
         }
       }
     },
@@ -77,6 +119,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Shake the phone or tap the tray to roll"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기기를 흔들거나 판을 탭해도 굴러갑니다"
           }
         }
       }
@@ -88,6 +136,12 @@
             "state": "translated",
             "value": "Press and hold to blow"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "길게 눌러 부세요"
+          }
         }
       }
     },
@@ -97,6 +151,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Safe"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "꽝"
           }
         }
       }
@@ -108,6 +168,12 @@
             "state": "translated",
             "value": "When you need someone's attention"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "누군가를 부를 때"
+          }
         }
       }
     },
@@ -117,6 +183,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tap to pause"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "누르면 잠시 멈춥니다"
           }
         }
       }
@@ -128,6 +200,12 @@
             "state": "translated",
             "value": "Pips"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "눈"
+          }
         }
       }
     },
@@ -137,6 +215,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ring for attention"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "눌러서 부르기"
           }
         }
       }
@@ -148,6 +232,12 @@
             "state": "translated",
             "value": "Click to count"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "눌러서 세기"
+          }
         }
       }
     },
@@ -157,6 +247,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Shuffle again"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 섞기"
           }
         }
       }
@@ -168,6 +264,12 @@
             "state": "translated",
             "value": "Flick again"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 튕기세요"
+          }
         }
       }
     },
@@ -177,6 +279,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pull to pop"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "당겨서 터뜨리기"
           }
         }
       }
@@ -188,6 +296,12 @@
             "state": "translated",
             "value": "Picked"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "당첨"
+          }
         }
       }
     },
@@ -197,6 +311,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Take turns pulling one stick each"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "돌아가며 제비를 하나씩 뽑으세요"
           }
         }
       }
@@ -208,6 +328,12 @@
             "state": "translated",
             "value": "No one can predict how the coin, dice or lots will land"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "동전과 주사위, 제비는 누구도 미리 알 수 없게 정해집니다"
+          }
         }
       }
     },
@@ -217,6 +343,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Flick the coin up"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "동전을 위로 튕기세요"
           }
         }
       }
@@ -228,6 +360,12 @@
             "state": "translated",
             "value": "Tails"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "뒤"
+          }
         }
       }
     },
@@ -237,6 +375,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Flip"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "뒤집기"
           }
         }
       }
@@ -248,6 +392,12 @@
             "state": "translated",
             "value": "Flip to time it"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "뒤집어서 시간 재기"
+          }
         }
       }
     },
@@ -257,6 +407,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Blow toward the microphone"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마이크를 향해 후— 불어보세요"
           }
         }
       }
@@ -268,6 +424,12 @@
             "state": "translated",
             "value": "Prop Pouch"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "만물 주머니"
+          }
         }
       }
     },
@@ -277,6 +439,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "When they need to see it from afar"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "멀리서 알릴 때"
           }
         }
       }
@@ -288,6 +456,12 @@
             "state": "translated",
             "value": "Words seen from afar"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "멀리서도 보이는 글자"
+          }
         }
       }
     },
@@ -297,6 +471,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Still"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "멈춘 글자"
           }
         }
       }
@@ -308,6 +488,12 @@
             "state": "translated",
             "value": "people"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "명"
+          }
         }
       }
     },
@@ -317,6 +503,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hourglass"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모래시계"
           }
         }
       }
@@ -328,6 +520,12 @@
             "state": "translated",
             "value": "Tap the hourglass to start"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모래시계를 누르면 시작합니다"
+          }
         }
       }
     },
@@ -337,6 +535,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Landed on the table"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "바닥에 떨어졌다"
           }
         }
       }
@@ -348,6 +552,12 @@
             "state": "translated",
             "value": "Press the bell to ring it"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "벨을 누르면 땡 하고 울립니다"
+          }
         }
       }
     },
@@ -357,6 +567,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Your message"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보여 줄 글자"
           }
         }
       }
@@ -368,6 +584,12 @@
             "state": "translated",
             "value": "minutes"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "분"
+          }
         }
       }
     },
@@ -377,6 +599,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Blow them out"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "불어서 끄는 촛불"
           }
         }
       }
@@ -388,6 +616,12 @@
             "state": "translated",
             "value": "The red one is out"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "빨간 제비가 나왔습니다"
+          }
         }
       }
     },
@@ -397,6 +631,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tweet ———"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "삑 ———"
           }
         }
       }
@@ -408,6 +648,12 @@
             "state": "translated",
             "value": "Color %lld"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "색 %lld"
+          }
         }
       }
     },
@@ -417,6 +663,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Birthday Candles"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "생일초"
           }
         }
       }
@@ -428,6 +680,12 @@
             "state": "translated",
             "value": "Light them all"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "성냥으로 모두 켜기"
+          }
         }
       }
     },
@@ -437,6 +695,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "May your wish come true"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "소원이 이루어지길"
           }
         }
       }
@@ -448,6 +712,12 @@
             "state": "translated",
             "value": "It's in your hand"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "손 안에 있다"
+          }
         }
       }
     },
@@ -457,6 +727,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Caught in hand"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "손 안에서 확인"
           }
         }
       }
@@ -468,6 +744,12 @@
             "state": "translated",
             "value": "Cover the screen with your palm to catch it"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "손바닥으로 화면을 덮어 잡으세요"
+          }
         }
       }
     },
@@ -477,6 +759,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "When you need a number"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "숫자가 필요할 때"
           }
         }
       }
@@ -488,6 +776,12 @@
             "state": "translated",
             "value": "Set the count back to zero?"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "숫자를 0으로 되돌릴까요?"
+          }
         }
       }
     },
@@ -497,6 +791,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "When you need to keep time"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시간을 잴 때"
           }
         }
       }
@@ -508,6 +808,12 @@
             "state": "translated",
             "value": "Time's up"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시간이 다 됐습니다"
+          }
         }
       }
     },
@@ -517,6 +823,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Referee Kit"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "심판 세트"
           }
         }
       }
@@ -528,6 +840,12 @@
             "state": "translated",
             "value": "Heads"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앞"
+          }
         }
       }
     },
@@ -537,6 +855,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Heads or tails"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앞 아니면 뒤"
           }
         }
       }
@@ -548,6 +872,12 @@
             "state": "translated",
             "value": "Press anywhere to add one"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "어디든 누르면 하나 올라갑니다"
+          }
         }
       }
     },
@@ -557,6 +887,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Over here"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "여기예요"
           }
         }
       }
@@ -568,6 +904,12 @@
             "state": "translated",
             "value": "When you leave it to luck"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "운에 맡기고 싶을 때"
+          }
         }
       }
     },
@@ -577,6 +919,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Motion"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "움직임"
           }
         }
       }
@@ -588,6 +936,12 @@
             "state": "translated",
             "value": "Thank you for the tip"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "응원 고맙습니다"
+          }
         }
       }
     },
@@ -597,6 +951,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "LED Sign"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전광판"
           }
         }
       }
@@ -608,6 +968,12 @@
             "state": "translated",
             "value": "Stick %lld"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "제비 %lld"
+          }
         }
       }
     },
@@ -617,6 +983,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Draw Lots"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "제비뽑기"
           }
         }
       }
@@ -628,6 +1000,12 @@
             "state": "translated",
             "value": "Dice"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "주사위"
+          }
         }
       }
     },
@@ -637,6 +1015,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pull the string down to pop"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "줄을 아래로 당기면 터집니다"
           }
         }
       }
@@ -648,6 +1032,12 @@
             "state": "translated",
             "value": "Tap a candle to light it"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "초를 탭해서 불을 붙이세요"
+          }
         }
       }
     },
@@ -657,6 +1047,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Swipe across the flames to put them out"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "촛불을 옆으로 쓸면 꺼집니다"
           }
         }
       }
@@ -668,6 +1064,12 @@
             "state": "translated",
             "value": "When there's something to celebrate"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "축하가 필요할 때"
+          }
         }
       }
     },
@@ -677,6 +1079,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "When it's time to cheer"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "축하할 때"
           }
         }
       }
@@ -688,6 +1096,12 @@
             "state": "translated",
             "value": "Swipe a card up to show it"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "카드를 위로 밀어 꺼내세요"
+          }
         }
       }
     },
@@ -697,6 +1111,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Show full screen"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "크게 띄우기"
           }
         }
       }
@@ -708,6 +1128,12 @@
             "state": "translated",
             "value": "Desk Bell"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "탁상 벨"
+          }
         }
       }
     },
@@ -717,6 +1143,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tap to open your hand"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "탭해서 손을 펴세요"
           }
         }
       }
@@ -728,6 +1160,12 @@
             "state": "translated",
             "value": "Tap to put it away"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "탭해서 집어넣기"
+          }
         }
       }
     },
@@ -737,6 +1175,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sent off"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "퇴장"
           }
         }
       }
@@ -748,6 +1192,12 @@
             "state": "translated",
             "value": "When someone has to make the call"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "판정이 필요할 때"
+          }
         }
       }
     },
@@ -757,6 +1207,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Party Popper"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "폭죽"
           }
         }
       }
@@ -768,6 +1224,12 @@
             "state": "translated",
             "value": "Pop the party popper"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "폭죽 터뜨리기"
+          }
         }
       }
     },
@@ -777,6 +1239,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Props for when you need one"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "필요할 때 꺼내 쓰는 소품"
           }
         }
       }
@@ -788,6 +1256,12 @@
             "state": "translated",
             "value": "Take one off"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "하나 빼기"
+          }
         }
       }
     },
@@ -797,6 +1271,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Roll one to six"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "하나부터 여섯 개"
           }
         }
       }
@@ -808,6 +1288,12 @@
             "state": "translated",
             "value": "When you're counting heads"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "하나씩 셀 때"
+          }
         }
       }
     },
@@ -817,6 +1303,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "One short straw"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "한 명만 당첨"
           }
         }
       }
@@ -828,6 +1320,12 @@
             "state": "translated",
             "value": "When one person has to be picked"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "한 명을 정할 때"
+          }
         }
       }
     },
@@ -837,6 +1335,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Total"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "합계"
           }
         }
       }
@@ -848,6 +1352,12 @@
             "state": "translated",
             "value": "Whistle and cards"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "호루라기와 카드"
+          }
         }
       }
     },
@@ -857,6 +1367,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fills the screen sideways · Tap again to close"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "화면을 가로로 가득 채웁니다 · 다시 누르면 닫힙니다"
           }
         }
       }
@@ -868,6 +1384,12 @@
             "state": "translated",
             "value": "Gold Coin"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "황금 동전"
+          }
         }
       }
     },
@@ -878,6 +1400,12 @@
             "state": "translated",
             "value": "Whoosh ———"
           }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "후 ———"
+          }
         }
       }
     },
@@ -887,6 +1415,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Scrolling"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "흐르는 글자"
           }
         }
       }

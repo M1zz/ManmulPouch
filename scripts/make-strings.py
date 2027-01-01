@@ -106,7 +106,9 @@ if missing or stale:
     sys.exit(f"번역 없음: {missing}\n소스에 없음: {stale}")
 
 catalog = {"sourceLanguage": "ko", "version": "1.0", "strings": {
-    key: {"localizations": {"en": {"stringUnit": {"state": "translated", "value": EN[key]}}}}
+    # 한국어도 값을 적는다. 비워 두면 빌드에 한국어 표가 생기지 않아, 한국어 기기에서 영어로 뜬다.
+    key: {"localizations": {lang: {"stringUnit": {"state": "translated", "value": text}}
+                            for lang, text in (("en", EN[key]), ("ko", key))}}
     for key in sorted(found)}}
 with open(os.path.join(ROOT, "Localizable.xcstrings"), "w", encoding="utf-8") as out:
     json.dump(catalog, out, ensure_ascii=False, indent=2, sort_keys=True)
