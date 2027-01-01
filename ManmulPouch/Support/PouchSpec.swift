@@ -26,11 +26,4 @@ enum PouchSpec: LeeoAppSpec {
         implemented: [.crashReporting, .analytics, .feedbackChannel, .policyLinks, .supportPage, .automatedTests],
         notApplicable: [.accountDeletion: "No accounts."]
     )
-
-    /// 의견과 지원 ▸ 앞으로 만들 기능. id 는 바꾸지 않는다.
-    static var roadmap: [LeeoRoadmapItem] {[
-        .init(id: "lots.names", status: .planned,
-              title: String(localized: "이름으로 제비뽑기"),
-              detail: String(localized: "이름을 적어 두고 그중에서 한 명을 뽑습니다.")),
-    ]}
 }

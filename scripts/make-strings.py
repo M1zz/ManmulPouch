@@ -26,8 +26,6 @@ EN = {
     "개발자 응원하기": "Tip the Developer", "응원 고맙습니다": "Thank you for the tip",
     # Feedback & support
     "의견과 지원": "Feedback & Support", "닫기": "Close",
-    "이름으로 제비뽑기": "Draw by name",
-    "이름을 적어 두고 그중에서 한 명을 뽑습니다.": "Write down names and pick one of them.",
     # Siri & Shortcuts
     "동전 던지기": "Flip a Coin", "동전을 던져 앞뒤를 알려 줍니다.": "Flips a coin and tells you heads or tails.",
     "앞면이 나왔어요.": "It's heads.", "뒷면이 나왔어요.": "It's tails.",

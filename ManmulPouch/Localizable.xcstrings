@@ -661,26 +661,6 @@
         }
       }
     },
-    "이름으로 제비뽑기": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Draw by name"
-          }
-        }
-      }
-    },
-    "이름을 적어 두고 그중에서 한 명을 뽑습니다.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Write down names and pick one of them."
-          }
-        }
-      }
-    },
     "전광판": {
       "localizations": {
         "en": {
