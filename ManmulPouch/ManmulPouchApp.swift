@@ -1,12 +1,18 @@
+import LeeoKit
 import SwiftUI
 
 @main
 struct ManmulPouchApp: App {
+    init() { LeeoKit.bootstrap(PouchSpec.self) }
+
     var body: some Scene {
         WindowGroup {
             HomeView()
                 .preferredColorScheme(.dark)
                 .task { await TipJar.shared.start() }
+                .leeoCelebrations(appName: PouchSpec.displayName)
+                .leeoSatisfactionCheck(PouchSpec.self)
+                .leeoFeedbackReplyNotice(PouchSpec.self)
         }
     }
 }
@@ -86,6 +92,8 @@ struct HomeView: View {
     /// `-prop bell` on the command line opens that prop directly (used for screenshots).
     @State private var path = [UserDefaults.standard.string(forKey: "prop")].compactMap { $0.flatMap(Prop.init) }
 
+    @State private var showsSupport = false
+
     var body: some View {
         NavigationStack(path: $path) {
             ZStack {
@@ -114,8 +122,13 @@ struct HomeView: View {
                             .padding(.horizontal, 24)
                             .padding(.vertical, 26)
 
-                        TipMenu()
-                            .padding(.bottom, 26)
+                        VStack(spacing: 18) {
+                            TipMenu()
+                            Button { showsSupport = true } label: {
+                                Label("의견과 지원", systemImage: "envelope").font(.body)
+                            }
+                        }
+                        .padding(.bottom, 26)
                     }
                 }
                 .scrollIndicators(.hidden)
@@ -124,6 +137,7 @@ struct HomeView: View {
             .navigationDestination(for: Prop.self) { $0.screen }
         }
         .tint(Pouch.goldMid)
+        .sheet(isPresented: $showsSupport) { SupportView() }
     }
 
     private var header: some View {

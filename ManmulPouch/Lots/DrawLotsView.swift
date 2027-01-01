@@ -1,3 +1,4 @@
+import LeeoKit
 import SwiftUI
 
 /// Drawing lots: a cup of sticks, exactly one has a red tip.
@@ -115,6 +116,8 @@ struct DrawLotsView: View {
         }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.22) {
             if index == winner {
+                LeeoAnalyticsCenter.track(.coreAction("prop"))
+                LeeoEngagement.shared.registerSignificantEvent()
                 SoundEngine.shared.revealChime()
                 Haptics.success()
             } else {

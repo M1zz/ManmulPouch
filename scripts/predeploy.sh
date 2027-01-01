@@ -48,9 +48,8 @@ git diff --quiet -- ManmulPouch/Localizable.xcstrings || {
   exit 1
 }
 
-# 테스트 타겟이 아직 없어 빌드까지만 확인한다.
-echo "🔨 빌드 확인 ($SCHEME)"
-xcodebuild build \
+echo "🧪 시험 ($SCHEME)"
+xcodebuild test \
   "$PROJECT_FLAG" "$PROJECT" \
   -scheme "$SCHEME" \
   -destination "$DEST" \

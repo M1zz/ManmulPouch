@@ -1,4 +1,5 @@
 import SceneKit
+import LeeoKit
 import SwiftUI
 
 // MARK: - Physics scene
@@ -297,6 +298,7 @@ final class DiceScene: NSObject, ObservableObject {
     private func finishRoll() {
         values = dieNodes.map(Self.upValue(of:))
         isRolling = false
+        LeeoAnalyticsCenter.track(.coreAction("prop"))
         SoundEngine.shared.diceClack()
         Haptics.success()
     }

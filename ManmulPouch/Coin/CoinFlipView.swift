@@ -1,3 +1,4 @@
+import LeeoKit
 import SwiftUI
 
 struct CoinFlipView: View {
@@ -187,6 +188,7 @@ struct CoinFlipView: View {
         guard !tallied, let outcome = model.outcome else { return }
         tallied = true
         if outcome { headsCount += 1 } else { tailsCount += 1 }
+        LeeoAnalyticsCenter.track(.coreAction("prop"))
     }
 }
 

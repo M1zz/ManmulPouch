@@ -42,7 +42,7 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 
 믿을 수 있게
 동전과 주사위, 제비의 결과는 누구도 미리 알 수 없게 정해지고, 애니메이션은 결과를 바꾸지 않습니다.
-광고가 없고, 계정도 인터넷 연결도 필요 없습니다. 개인정보를 수집하지 않습니다.
+광고가 없고, 계정도 인터넷 연결도 필요 없습니다.
 마이크는 촛불을 불어 끌 때만 쓰며 녹음하지 않습니다.
 
 iPhone에서 쓸 수 있습니다.
@@ -102,7 +102,7 @@ Pull the string on the party popper for a burst of confetti.
 
 FAIR AND PRIVATE
 No one can predict how the coin, dice or lots will land, and the animation never changes the result.
-No ads, no account and no internet connection needed. The app collects no personal data.
+No ads, no account and no internet connection needed.
 The microphone is used only to blow out the candles, and nothing is recorded.
 
 Made for iPhone.
@@ -129,7 +129,7 @@ https://m1zz.github.io/ManmulPouch/en/
 
 ## 심사 메모
 
-No account or sign-in is required, and there are no in-app purchases, subscriptions or ads. The app works fully offline.
+No account or sign-in is required, and there are no subscriptions or ads. The only in-app purchases are three optional tips that unlock nothing. Every prop works offline.
 
 1. Screen recording: provided in the App Review reply in App Store Connect (recorded on a physical iPhone).
 
