@@ -8,6 +8,15 @@ final class PouchTests: XCTestCase {
         XCTAssertTrue(errors.isEmpty, "\(errors)")
     }
 
+    /// 지금 결과는 빼고, 그 앞의 다섯 번을 최근 것부터 보여 준다.
+    func testRollHistoryShowsFiveEarlierTotals() {
+        var history = RollHistory()
+        history.add(1)
+        XCTAssertEqual(history.earlier, [])
+        (2...8).forEach { history.add($0) }
+        XCTAssertEqual(history.earlier, [7, 6, 5, 4, 3])
+    }
+
     /// 6,000번에 한 번이라도 어긋날 확률이 사실상 없는 넉넉한 범위로 본다.
     func testCoinAndDieAreFair() {
         let heads = (0..<6000).filter { _ in FateRandom.coin() }.count

@@ -1,9 +1,13 @@
+import LeeoKit
 import SwiftUI
 
 // MARK: - View
 
 struct DiceView: View {
     @StateObject private var scene = DiceScene()
+    /// 미리 써 보기: 지난 결과. 정식으로 낼 때 스위치를 지운다.
+    @AppStorage(LeeoPreview.key("dice.history")) private var showsHistory = false
+    @State private var history = RollHistory()
 
     var body: some View {
         ZStack {
@@ -27,6 +31,18 @@ struct DiceView: View {
                 totalLabel
                     .padding(.top, 4)
 
+                if showsHistory, !history.earlier.isEmpty {
+                    HStack(spacing: 10) {
+                        Text("지난 결과")
+                        Text(verbatim: history.earlier.map(String.init).joined(separator: " · "))
+                            .monospacedDigit()
+                    }
+                    .font(.body)
+                    .foregroundStyle(Pouch.boneDim)
+                    .accessibilityElement(children: .combine)
+                    .padding(.top, 8)
+                }
+
                 Spacer(minLength: 0)
 
                 rollButton
@@ -41,6 +57,9 @@ struct DiceView: View {
         }
         .onReceive(NotificationCenter.default.publisher(for: .deviceDidShake)) { _ in
             scene.roll()
+        }
+        .onChange(of: scene.isRolling) { _, rolling in
+            if !rolling { history.add(scene.total) }
         }
         .onAppear {
             guard Pouch.demo else { return }
@@ -123,6 +142,20 @@ struct DiceView: View {
         }
         .disabled(scene.isRolling)
         .padding(.horizontal, 44)
+    }
+}
+
+// MARK: - Earlier rolls
+
+/// 이 화면을 여는 동안 나온 합계. 지금 결과는 위에 크게 보이므로 그 앞의 다섯 번만 보여 준다.
+struct RollHistory {
+    private var totals: [Int] = []
+
+    /// 최근 것부터.
+    var earlier: [Int] { Array(totals.dropLast().suffix(5).reversed()) }
+
+    mutating func add(_ total: Int) {
+        totals = (totals + [total]).suffix(6)
     }
 }
 

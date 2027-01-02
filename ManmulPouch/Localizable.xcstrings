@@ -1137,6 +1137,22 @@
         }
       }
     },
+    "주사위 지난 결과 보기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Earlier dice rolls"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "주사위 지난 결과 보기"
+          }
+        }
+      }
+    },
     "주사위 하나를 굴려 나온 눈을 알려 줍니다.": {
       "localizations": {
         "en": {
@@ -1153,6 +1169,22 @@
         }
       }
     },
+    "주사위를 여러 번 굴릴 때 앞서 나온 합계 다섯 개를 함께 보여 줍니다.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See your last five totals while you keep rolling."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "주사위를 여러 번 굴릴 때 앞서 나온 합계 다섯 개를 함께 보여 줍니다."
+          }
+        }
+      }
+    },
     "줄을 아래로 당기면 터집니다": {
       "localizations": {
         "en": {
@@ -1165,6 +1197,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "줄을 아래로 당기면 터집니다"
+          }
+        }
+      }
+    },
+    "지난 결과": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Earlier"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지난 결과"
           }
         }
       }

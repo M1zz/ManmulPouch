@@ -26,6 +26,9 @@ EN = {
     "개발자 응원하기": "Tip the Developer", "응원 고맙습니다": "Thank you for the tip",
     # Feedback & support
     "의견과 지원": "Feedback & Support", "닫기": "Close",
+    "주사위 지난 결과 보기": "Earlier dice rolls",
+    "주사위를 여러 번 굴릴 때 앞서 나온 합계 다섯 개를 함께 보여 줍니다.": "See your last five totals while you keep rolling.",
+    "지난 결과": "Earlier",
     # Siri & Shortcuts
     "동전 던지기": "Flip a Coin", "동전을 던져 앞뒤를 알려 줍니다.": "Flips a coin and tells you heads or tails.",
     "앞면이 나왔어요.": "It's heads.", "뒷면이 나왔어요.": "It's tails.",

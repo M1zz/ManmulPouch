@@ -26,4 +26,12 @@ enum PouchSpec: LeeoAppSpec {
         implemented: [.crashReporting, .analytics, .feedbackChannel, .policyLinks, .supportPage, .automatedTests],
         notApplicable: [.accountDeletion: "No accounts."]
     )
+
+    /// 앞으로 만들 기능. id 는 바꾸지 않는다.
+    static var roadmap: [LeeoRoadmapItem] {[
+        .init(id: "dice.history", status: .building,
+              title: String(localized: "주사위 지난 결과 보기"),
+              detail: String(localized: "주사위를 여러 번 굴릴 때 앞서 나온 합계 다섯 개를 함께 보여 줍니다."),
+              preview: true),
+    ]}
 }
